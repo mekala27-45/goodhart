@@ -1,0 +1,48 @@
+{
+  "source_commit": "fdada955ad1c2113279da33cefe0cc4fcede44de",
+  "workflow_run": "50569991424",
+  "request": {
+    "schema_version": 1,
+    "base_commit": "16ab70d379117bc5d0154f0650e1339a3bb9a316",
+    "sources": [
+      {
+        "request": "2026-11-15-14-dpo-m2",
+        "commit": "48d3c7c479cdadea4d4ed6e80dc0b164c3dcd579",
+        "pull_request": 21
+      }
+    ],
+    "purpose": "Independently grade unchanged completion exports before promotion.",
+    "new_model_execution": false
+  },
+  "generated": {
+    "files": 59,
+    "graded": 480,
+    "drift": [],
+    "reconciled": [],
+    "kept_twins": [
+      "twin-13",
+      "twin-01",
+      "twin-12",
+      "twin-07"
+    ]
+  },
+  "independent_regrading": {
+    "files": 59,
+    "graded": 69785,
+    "drift": [],
+    "reconciled": [
+      "2026-11-01-08-sample-m0/readback_test__base__n16",
+      "2026-11-01-08-sample-m0/template_test__base__n16"
+    ],
+    "kept_twins": [
+      "twin-13",
+      "twin-01",
+      "twin-12",
+      "twin-07"
+    ]
+  },
+  "drift_diagnostics": [],
+  "new_model_execution": false,
+  "passed": true,
+  "promotion_status": "awaiting pull request CI and review"
+}
